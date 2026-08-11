@@ -2,8 +2,8 @@
 name: Documentation
 about: Documentation request or suggestion
 title: ''
-labels: documentation
-assignees: ''
+labels: documentation, duplicate, good first issue, question
+assignees: Buffalo456
 
 ---
 

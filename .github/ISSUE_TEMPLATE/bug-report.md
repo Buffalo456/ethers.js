@@ -1,9 +1,9 @@
 ---
 name: Bug Report
 about: Create a report to help us improve
-title: ''
-labels: investigate
-assignees: ''
+title: suggested bug fixes and description of the solutions
+labels: bug, invalid
+assignees: Buffalo456
 
 ---
 
