@@ -1,9 +1,9 @@
 ---
 name: Feature Request
 about: Suggest a new feature for ethers
-title: ''
-labels: ''
-assignees: ''
+title: suggested adding additional feature or improvements
+labels: documentation, good first issue, invalid, question
+assignees: Buffalo456
 
 ---
 
